@@ -2,39 +2,39 @@
   "name": "poor-hackers-almanac",
   "version": "1.0.0",
   "private": true,
+  "homepage": "https://rishipappu.github.io/poor-hackers-almanac",
   "scripts": {
-    "start": "react-scripts start",
-    "build": "react-scripts build",
+    "start": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
     "lint": "eslint .",
     "lint:fix": "npm run lint -- --fix",
-    "homepage": "https://rishipappu.github.io/poor-hackers-almanac",
-    "predeploy": "yarn build run",
-    "deploy": "gh-pages -d build",
-    "test": "react-scripts test",
-    "eject": "react-scripts eject"
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d build"
   },
   "dependencies": {
-    "algoliasearch": "3.30.0",
-    "gh-pages": "^2.0.1",
-    "react": "16.6.3",
-    "react-dom": "16.6.3",
-    "react-instantsearch-dom": "5.4.0",
-    "react-scripts": "2.1.1"
+    "algoliasearch": "^4.24.0",
+    "react": "16.14.0",
+    "react-dom": "16.14.0",
+    "react-instantsearch-dom": "^6.40.4"
   },
   "devDependencies": {
-    "eslint": "5.6.0",
-    "eslint-config-algolia": "13.2.3",
-    "eslint-config-prettier": "3.3.0",
-    "eslint-plugin-import": "2.16.0",
-    "eslint-plugin-prettier": "3.0.1",
-    "eslint-plugin-react": "7.11.1",
-    "prettier": "1.15.3",
-    "prop-types": "15.6.2"
-  },
-  "browserslist": [
-    ">0.2%",
-    "not dead",
-    "not ie <= 11",
-    "not op_mini all"
-  ]
+    "@babel/eslint-parser": "^8.1.8",
+    "@eslint-community/eslint-plugin-eslint-comments": "^4.8.1",
+    "@stylistic/eslint-plugin": "^5.0.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "eslint": "^9.0.0",
+    "eslint-config-algolia": "^24.0.0",
+    "eslint-config-prettier": "^10.2.0",
+    "eslint-plugin-import": "^2.32.0",
+    "eslint-plugin-jsdoc": "^65.10.3",
+    "eslint-plugin-jsx-a11y": "^6.10.2",
+    "eslint-plugin-prettier": "^5.5.7",
+    "eslint-plugin-react": "^7.37.5",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "gh-pages": "^6.3.0",
+    "prettier": "^3.0.0",
+    "prop-types": "15.8.1",
+    "vite": "^8.4.6"
+  }
 }

@@ -21,12 +21,17 @@ const Tags = ({ hit }) => (
     ))}
   </div>
 );
+// Only link to web addresses, so a tampered search record can't inject a
+// "javascript:" URL.
+const isWebLink = link => /^https?:\/\//i.test(link);
+
 const Links = ({ hit }) => (
   <div className="links">
     <strong>Relevant Links:</strong>
-    {hit.relevantLinks.map(link => (
+    {hit.relevantLinks.filter(isWebLink).map(link => (
       <a
         target="_blank"
+        rel="noopener noreferrer"
         href={link}
         className="tag"
         key={hit.objectID + hit.relevantLinks.indexOf(link)}
